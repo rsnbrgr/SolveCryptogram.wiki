@@ -1,7 +1,7 @@
 "SolveCryptogram" is a Python module that provides Twitter support for the SubSolver application.  The author created it for Twitter's [@SolveCryptogram](https://twitter.com/SolveCryptogram) account.
 
 # Commands it recognizes
-[@SolveCryptogram](https://twitter.com/SolveCryptogram) recognizes commands in the form of keywords often followed by cryptogram text.  It currently only understands English commands and solves only English cryptograms but it could someday recognize other languages given the appropriate "corpus" text files.
+[@SolveCryptogram](https://twitter.com/SolveCryptogram) recognizes commands in the form of keywords often followed by English-language cryptogram text.  It might someday recognize other languages given the appropriate "corpus" text files for SubSolver.
 
 ## "help"
 If [@SolveCryptogram](https://twitter.com/SolveCryptogram) receives a tweet in the form of `@SolveCryptogram help` it will construct a reply string with a limited command set.  The keyword "help" is case-insensitive.  It is up to the calling program to send the reply string as a tweet.
