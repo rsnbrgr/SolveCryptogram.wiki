@@ -14,9 +14,9 @@ If [@SolveCryptogram](https://twitter.com/SolveCryptogram) receives a tweet in t
 ## "decypher:"
 _(Notice the colon)_
 
-If @SolveCryptogram receives a tweet in the form of `decypher: {cryptogram}` it will construct a reply tweet with the plaintext.  The keyword "decypher:" is case-insensitive.  ALL text after the keyword must be the cryptogram.
+If [@SolveCryptogram](https://twitter.com/SolveCryptogram) receives a tweet in the form of `decypher: {cryptogram}` it will construct a reply tweet with the plaintext.  The keyword "decypher:" is case-insensitive.  ALL text after the keyword must be the cryptogram.
 
 ## "encypher:"
 _(Notice the colon)_
 
-If @SolveCryptogram receives a tweet in the form of `encypher: {plaintext}` it will construct a reply tweet with the cryptogram for your plaintext.  The keyword "encypher:" is case-insensitive.  You can then delete your tweet so people can't solve it just by searching for the cryptogram text.
+If [@SolveCryptogram](https://twitter.com/SolveCryptogram) receives a tweet in the form of `encypher: {plaintext}` it will construct a reply tweet with the cryptogram for your plaintext.  The keyword "encypher:" is case-insensitive.  You can then delete your tweet so people can't solve it just by searching for the cryptogram text.
